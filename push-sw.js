@@ -6,8 +6,7 @@ self.addEventListener('push', (event) => {
     body: m.body || '',
     tag: m.tag,
     renotify: !!m.tag,
-    icon: 'icon.svg',
-    badge: 'icon.svg',
+    icon: 'icon-192.png',
     data: { url: m.url || self.registration.scope },
   }));
 });
