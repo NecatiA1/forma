@@ -1,0 +1,1 @@
+import{i as e}from"./react-B3-XkM94.js";var t=e();function n(e,n,r=!1){let i=(0,t.useRef)(e);i.current=e,(0,t.useEffect)(()=>{if(n==null)return;let e=()=>{document.visibilityState===`visible`&&i.current()},t=setInterval(e,n);return r&&document.addEventListener(`visibilitychange`,e),()=>{clearInterval(t),document.removeEventListener(`visibilitychange`,e)}},[n,r])}export{n as t};
