@@ -1,0 +1,1 @@
+function e(e,t,n){let r={...e},i=!1;for(let a of Object.keys(n))Object.is(e[a],t[a])&&!Object.is(e[a],n[a])&&(r[a]=n[a],i=!0);return i?r:e}export{e as t};
